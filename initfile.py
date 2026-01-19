@@ -10,3 +10,5 @@ print("Select your character name")
 username = input("Username: ")
 
 print(f'Awesome, {username}')
+
+print('You are ready to start your path')
